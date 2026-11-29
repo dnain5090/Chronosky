@@ -1,0 +1,9 @@
+{
+  "name": "orbithunter",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node --check dist/app.js && node --check dist/assets/fits-search-worker.js && node --check dist/assets/tracking-worker.js && node --check dist/assets/tracking-lab.mjs && node --check dist/assets/tracking-core.mjs && node --check dist/assets/tracking-session.mjs && node --check dist/assets/tracking-overlay.mjs && node --check dist/assets/tracking-time.mjs && node --check dist/assets/observation-panel.mjs && node --check dist/assets/observation-context.mjs && node --check dist/assets/observation-analysis.mjs && node --check dist/assets/observation-changes.mjs && node --check dist/assets/change-dashboard.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

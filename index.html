@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbfaff">
+  <meta name="description" content="Explore real infrared sky pictures from NASA’s SPHEREx mission and see how they change over time.">
+  <title>Chronosky — Explore the changing sky</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell header-inner">
+      <a class="brand" href="#home" aria-label="Chronosky home"><span class="brand-mark" data-icon="logo"></span><span>Chrono<span class="brand-accent">sky</span></span></a>
+      <button class="hamburger icon-button" aria-label="Menu" aria-expanded="false" data-icon="menu" id="menu"></button>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#explore">Explore</a><a href="#movie">Movie</a><a href="#lab">Tracking Lab</a><a href="#discover">Discover</a>
+      </nav>
+      <a class="header-help" href="#about"><span data-icon="help"></span> About</a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section id="home-view" class="page">
+      <div class="hero">
+        <div class="shell hero-inner">
+          <div class="hero-copy">
+            <div class="mission"><span data-icon="sparkles"></span> Made with real NASA data</div>
+            <h1>Find what <em>moves.</em></h1>
+            <p>See the sky in infrared. Compare real pictures from NASA’s SPHEREx mission and find out what moves between visits.</p>
+            <div class="actions hero-actions">
+              <a class="button primary" href="#explore"><span data-icon="compass"></span> Explore the sky</a>
+              <a class="button secondary" href="#movie"><span data-icon="play"></span> Watch Vesta</a>
+            </div>
+          </div>
+          <figure class="visit-film"><figcaption><strong>Vesta across three visits</strong><small>SPHEREx · August 2025 · UTC</small></figcaption><div class="visit-strip"><a href="#movie" aria-label="Open Vesta movie"><img src="/assets/vesta-1.png" alt="Vesta field, visit 1"><span>4 Aug · 11:05</span></a><a href="#movie" aria-label="Open Vesta movie"><img src="/assets/vesta-2.png" alt="Vesta field, visit 2"><span>5 Aug · 00:08</span></a><a href="#movie" aria-label="Open Vesta movie"><img src="/assets/vesta-3.png" alt="Vesta field, visit 3"><span>5 Aug · 13:08</span></a></div><a href="#movie" class="visit-play">▶ Play observations</a></figure>
+        </div>
+      </div>
+      <section class="shell featured">
+        <div class="section-head"><div><h2>Pick a place to start</h2><p>Compare visits, inspect a candidate, and save a movie of the evidence.</p></div></div>
+        <div class="cards">
+          <a class="feature-card" href="#time?vesta">
+            <div class="feature-image vesta-cover"><img src="/assets/vesta-2.png" alt="" loading="lazy"><span class="feature-icon" data-icon="orbit"></span></div>
+            <div class="feature-body"><span class="category">Asteroid</span><h3>Track Vesta</h3><p>Follow a known asteroid through three infrared observations.</p><span class="card-action">Open Vesta</span></div>
+          </a>
+          <a class="feature-card" href="#movie?library"><div class="feature-image"><img src="/api/asteroids/220.png" alt="Infrared asteroid cutout" loading="lazy"></div><div class="feature-body"><h3>Asteroid FITS library</h3><p>Choose a known asteroid and compare its infrared observations.</p><span class="card-action">Choose visits</span></div></a>
+          <a class="feature-card" href="#discover">
+            <div class="feature-image practice-cover"><img src="/assets/practice-2.png" alt="" loading="lazy"><span class="feature-icon" data-icon="scan"></span></div>
+            <div class="feature-body"><span class="category">Practice field</span><h3>Find moving objects</h3><p>Use the Chronosky engine to find three planted objects.</p><span class="card-action">Try the search</span></div>
+          </a>
+        </div>
+      </section>
+    </section>
+    <section id="explore-view" class="page shell inner" hidden></section>
+    <section id="time-view" class="page shell inner" hidden></section>
+    <section id="lab-view" class="page shell inner" hidden></section>
+    <section id="discover-view" class="page shell inner" hidden></section>
+    
+    <section id="about-view" class="page shell inner" hidden></section>
+  </main>
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <a class="brand" href="#home"><span class="brand-mark" data-icon="logo"></span><span>Chrono<span class="brand-accent">sky</span></span></a>
+      <p>Sky observations from NASA’s SPHEREx mission.</p>
+      <div><a href="#about">How it works</a><a href="https://irsa.ipac.caltech.edu/Missions/spherex.html" target="_blank" rel="noreferrer">NASA archive</a></div>
+    </div>
+  </footer>
+</body>
+</html>

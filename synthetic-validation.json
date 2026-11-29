@@ -1,0 +1,312 @@
+{
+  "candidate_generation": {
+    "recovered": 3,
+    "total_truth": 3,
+    "recall": 1.0,
+    "unmatched": 0,
+    "duplicates": 0,
+    "candidates": 3
+  },
+  "rows": {
+    "motion": {
+      "available": 3,
+      "fixed": {
+        "recovered": 3,
+        "total_truth": 3,
+        "recall": 1.0,
+        "unmatched": 0,
+        "duplicates": 0,
+        "candidates": 3
+      },
+      "threshold_at_80": -0.0009530470107770809,
+      "at_80": {
+        "recovered": 3,
+        "total_truth": 3,
+        "recall": 1.0,
+        "unmatched": 0,
+        "duplicates": 0,
+        "candidates": 3
+      }
+    },
+    "binary": {
+      "available": 3,
+      "fixed": {
+        "recovered": 3,
+        "total_truth": 3,
+        "recall": 1.0,
+        "unmatched": 0,
+        "duplicates": 0,
+        "candidates": 3
+      },
+      "threshold_at_80": 1,
+      "at_80": {
+        "recovered": 3,
+        "total_truth": 3,
+        "recall": 1.0,
+        "unmatched": 0,
+        "duplicates": 0,
+        "candidates": 3
+      }
+    },
+    "continuous": {
+      "available": 3,
+      "fixed": {
+        "recovered": 3,
+        "total_truth": 3,
+        "recall": 1.0,
+        "unmatched": 0,
+        "duplicates": 0,
+        "candidates": 3
+      },
+      "threshold_at_80": 130.00744689418562,
+      "at_80": {
+        "recovered": 3,
+        "total_truth": 3,
+        "recall": 1.0,
+        "unmatched": 0,
+        "duplicates": 0,
+        "candidates": 3
+      }
+    },
+    "z4": {
+      "available": 3,
+      "fixed": {
+        "recovered": 3,
+        "total_truth": 3,
+        "recall": 1.0,
+        "unmatched": 0,
+        "duplicates": 0,
+        "candidates": 3
+      },
+      "threshold_at_80": 106.41032519748653,
+      "at_80": {
+        "recovered": 3,
+        "total_truth": 3,
+        "recall": 1.0,
+        "unmatched": 0,
+        "duplicates": 0,
+        "candidates": 3
+      }
+    },
+    "z5": {
+      "available": 3,
+      "fixed": {
+        "recovered": 3,
+        "total_truth": 3,
+        "recall": 1.0,
+        "unmatched": 0,
+        "duplicates": 0,
+        "candidates": 3
+      },
+      "threshold_at_80": 12.985663889741707,
+      "at_80": {
+        "recovered": 3,
+        "total_truth": 3,
+        "recall": 1.0,
+        "unmatched": 0,
+        "duplicates": 0,
+        "candidates": 3
+      }
+    }
+  },
+  "tolerance_arcsec": 6.0,
+  "injection_smoke_test": {
+    "eligible": 1,
+    "skipped": [],
+    "planned": 1,
+    "d3_injected_ujy": 3000,
+    "tiers": "7 formal contrast sigma in D6",
+    "injected": {
+      "candidate_generation": {
+        "recovered": 1,
+        "total_truth": 1,
+        "recall": 1.0,
+        "unmatched": 2,
+        "duplicates": 0,
+        "candidates": 3
+      },
+      "rows": {
+        "motion": {
+          "available": 3,
+          "fixed": {
+            "recovered": 1,
+            "total_truth": 1,
+            "recall": 1.0,
+            "unmatched": 2,
+            "duplicates": 0,
+            "candidates": 3
+          },
+          "threshold_at_80": -8.963579098418751e-06,
+          "at_80": {
+            "recovered": 1,
+            "total_truth": 1,
+            "recall": 1.0,
+            "unmatched": 0,
+            "duplicates": 0,
+            "candidates": 1
+          }
+        },
+        "binary": {
+          "available": 3,
+          "fixed": {
+            "recovered": 1,
+            "total_truth": 1,
+            "recall": 1.0,
+            "unmatched": 2,
+            "duplicates": 0,
+            "candidates": 3
+          },
+          "threshold_at_80": 1,
+          "at_80": {
+            "recovered": 1,
+            "total_truth": 1,
+            "recall": 1.0,
+            "unmatched": 2,
+            "duplicates": 0,
+            "candidates": 3
+          }
+        },
+        "continuous": {
+          "available": 3,
+          "fixed": {
+            "recovered": 1,
+            "total_truth": 1,
+            "recall": 1.0,
+            "unmatched": 2,
+            "duplicates": 0,
+            "candidates": 3
+          },
+          "threshold_at_80": 9.738487685420658,
+          "at_80": {
+            "recovered": 1,
+            "total_truth": 1,
+            "recall": 1.0,
+            "unmatched": 2,
+            "duplicates": 0,
+            "candidates": 3
+          }
+        },
+        "z4": {
+          "available": 3,
+          "fixed": {
+            "recovered": 1,
+            "total_truth": 1,
+            "recall": 1.0,
+            "unmatched": 2,
+            "duplicates": 0,
+            "candidates": 3
+          },
+          "threshold_at_80": 7.164022712926432,
+          "at_80": {
+            "recovered": 1,
+            "total_truth": 1,
+            "recall": 1.0,
+            "unmatched": 2,
+            "duplicates": 0,
+            "candidates": 3
+          }
+        },
+        "z5": {
+          "available": 3,
+          "fixed": {
+            "recovered": 0,
+            "total_truth": 1,
+            "recall": 0.0,
+            "unmatched": 2,
+            "duplicates": 0,
+            "candidates": 2
+          },
+          "threshold_at_80": 0.8737435659585951,
+          "at_80": {
+            "recovered": 1,
+            "total_truth": 1,
+            "recall": 1.0,
+            "unmatched": 2,
+            "duplicates": 0,
+            "candidates": 3
+          }
+        }
+      },
+      "tolerance_arcsec": 6.0
+    },
+    "original": {
+      "candidate_generation": {
+        "recovered": 0,
+        "total_truth": 1,
+        "recall": 0.0,
+        "unmatched": 2,
+        "duplicates": 0,
+        "candidates": 2
+      },
+      "rows": {
+        "motion": {
+          "available": 2,
+          "fixed": {
+            "recovered": 0,
+            "total_truth": 1,
+            "recall": 0.0,
+            "unmatched": 2,
+            "duplicates": 0,
+            "candidates": 2
+          },
+          "threshold_at_80": null,
+          "at_80": null
+        },
+        "binary": {
+          "available": 2,
+          "fixed": {
+            "recovered": 0,
+            "total_truth": 1,
+            "recall": 0.0,
+            "unmatched": 2,
+            "duplicates": 0,
+            "candidates": 2
+          },
+          "threshold_at_80": null,
+          "at_80": null
+        },
+        "continuous": {
+          "available": 2,
+          "fixed": {
+            "recovered": 0,
+            "total_truth": 1,
+            "recall": 0.0,
+            "unmatched": 2,
+            "duplicates": 0,
+            "candidates": 2
+          },
+          "threshold_at_80": null,
+          "at_80": null
+        },
+        "z4": {
+          "available": 2,
+          "fixed": {
+            "recovered": 0,
+            "total_truth": 1,
+            "recall": 0.0,
+            "unmatched": 2,
+            "duplicates": 0,
+            "candidates": 2
+          },
+          "threshold_at_80": null,
+          "at_80": null
+        },
+        "z5": {
+          "available": 2,
+          "fixed": {
+            "recovered": 0,
+            "total_truth": 1,
+            "recall": 0.0,
+            "unmatched": 2,
+            "duplicates": 0,
+            "candidates": 2
+          },
+          "threshold_at_80": null,
+          "at_80": null
+        }
+      },
+      "tolerance_arcsec": 6.0
+    },
+    "note": "Unmatched real-field candidates are unverified. Original matches at injection sites measure chance coincidences."
+  }
+}

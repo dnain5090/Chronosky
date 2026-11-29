@@ -1,0 +1,1 @@
+The complete offline project includes large science data files. The code archive omits the 20 asteroid data packs, three Vesta science bundles and full candidate export. Asteroid packs and science bundles can be retrieved from https://orbithunter-infrared.vercel.app/assets/ under their original filenames.
