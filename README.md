@@ -1,5 +1,7 @@
 # OrbitHunter scientific engine
 
+Direct Link - https://orbithunter-infrared.vercel.app/#home
+
 A standalone Python package for a blind, three-visit short-arc search in paired full-frame SPHEREx DR1 D3/D6 images. A source catalogue from D3 proposes paths. D6 tests each proposed path against the stationary sky. Input ephemerides are used only by the separate evaluator. There is no frontend or hosted service.
 
 ## Install and run
